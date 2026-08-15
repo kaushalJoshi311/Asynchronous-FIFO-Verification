@@ -1,0 +1,9 @@
+# running in formal/async_fifo/src/
+read_verilog -formal -sv async_fifo.sv
+read_verilog -formal -sv async_fifo_formal.sv
+prep -top async_fifo_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

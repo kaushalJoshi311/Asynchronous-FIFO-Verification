@@ -1,0 +1,118 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module async_fifo_formal.
+Found 0 SCCs in module $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing ASYNC2SYNC pass.
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$439 ($adff): ARST=\wr_rst_n, D=\wr_ptr_gray_next, Q=\wr_ptr_gray
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$438 ($adff): ARST=\wr_rst_n, D=\wr_ptr_bin_next, Q=\wr_ptr_bin
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$434 ($adff): ARST=\rd_rst_n, D=\rd_ptr_gray_next, Q=\rd_ptr_gray
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$433 ($adff): ARST=\rd_rst_n, D=\rd_ptr_bin_next, Q=\rd_ptr_bin
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$432 ($adff): ARST=\rd_rst_n, D=$0\rd_data[7:0], Q=\rd_data
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$431 ($adff): ARST=\wr_rst_n, D=\rd_ptr_gray_sync1, Q=\rd_ptr_gray_sync2
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$430 ($adff): ARST=\wr_rst_n, D=\rd_ptr_gray, Q=\rd_ptr_gray_sync1
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$429 ($adff): ARST=\rd_rst_n, D=\wr_ptr_gray_sync1, Q=\wr_ptr_gray_sync2
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$428 ($adff): ARST=\rd_rst_n, D=\wr_ptr_gray, Q=\wr_ptr_gray_sync1
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$427 ($adff): ARST=\rd_rst_n, D=\empty_next, Q=\empty
+Replacing $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.$procdff$426 ($adff): ARST=\wr_rst_n, D=\f_full_next, Q=\full
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \async_fifo_formal..
+Finding unused cells or wires in module $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo..
+
+7. Executing FORMALFF pass.
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo..
+Finding unused cells or wires in module \async_fifo_formal..
+Removed 6 unused cells and 6 unused wires.
+<suppressed ~8 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo...
+Checking module async_fifo_formal...
+Warning: Wire async_fifo_formal.\wr_clk is used but has no driver.
+Warning: Wire async_fifo_formal.\rd_clk is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.full_next is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.wr_ptr_gray_sync2 is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.empty_next is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.rd_ptr_bin_next is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.rd_ptr_gray_next is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.wr_ptr_bin_next is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.wr_ptr_gray_next is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.rd_ptr_gray is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.wr_ptr_gray is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.rd_ptr_bin is used but has no driver.
+Warning: Wire async_fifo_formal.\dut.wr_ptr_bin is used but has no driver.
+Found and reported 13 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.
+Optimizing module async_fifo_formal.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo'.
+Finding identical cells in module `\async_fifo_formal'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo..
+Finding unused cells or wires in module \async_fifo_formal..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~1 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo..
+Finding unused cells or wires in module \async_fifo_formal..
+Removed 0 unused cells and 29 unused wires.
+<suppressed ~2 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+Warnings: 13 unique messages, 13 total
+End of script. Logfile hash: eb79a7da05, CPU: user 0.03s system 0.01s, MEM: 16.13 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 33% 4x opt_clean (0 sec), 14% 1x opt_expr (0 sec), ...

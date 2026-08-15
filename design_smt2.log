@@ -1,0 +1,134 @@
+
+ /----------------------------------------------------------------------------\
+ |                                                                            |
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |                                                                            |
+ |  Copyright (C) 2012 - 2020  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |                                                                            |
+ |  Permission to use, copy, modify, and/or distribute this software for any  |
+ |  purpose with or without fee is hereby granted, provided that the above    |
+ |  copyright notice and this permission notice appear in all copies.         |
+ |                                                                            |
+ |  THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES  |
+ |  WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF          |
+ |  MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR   |
+ |  ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES    |
+ |  WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN     |
+ |  ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF   |
+ |  OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.            |
+ |                                                                            |
+ \----------------------------------------------------------------------------/
+
+ Yosys 0.33 (git sha1 2584903a060)
+
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \async_fifo_formal
+Used module:     $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo
+
+2.2. Analyzing design hierarchy..
+Top module:  \async_fifo_formal
+Used module:     $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo
+Removed 0 unused modules.
+Module async_fifo_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== async_fifo_formal ===
+
+   Number of wires:                 57
+   Number of wire bits:             84
+   Number of public wires:          38
+   Number of public wire bits:      59
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 72
+     $add                            1
+     $anyinit                        9
+     $anyseq                        23
+     $assert                        15
+     $assume                         4
+     $eq                             8
+     $ff                             2
+     $ge                             1
+     $initstate                      1
+     $mux                            3
+     $ne                             1
+     $not                            3
+     $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo      1
+
+=== $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo ===
+
+   Number of wires:                 74
+   Number of wire bits:            304
+   Number of public wires:          49
+   Number of public wire bits:     200
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 57
+     $add                            2
+     $anyinit                       11
+     $anyseq                         2
+     $assume                         2
+     $eq                             2
+     $logic_and                      2
+     $logic_not                      2
+     $mem_v2                         1
+     $mux                           28
+     $not                            3
+     $xor                            2
+
+=== design hierarchy ===
+
+   async_fifo_formal                 1
+     $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo      1
+
+   Number of wires:                131
+   Number of wire bits:            388
+   Number of public wires:          87
+   Number of public wire bits:     259
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                128
+     $add                            3
+     $anyinit                       20
+     $anyseq                        25
+     $assert                        15
+     $assume                         6
+     $eq                            10
+     $ff                             2
+     $ge                             1
+     $initstate                      1
+     $logic_and                      2
+     $logic_not                      2
+     $mem_v2                         1
+     $mux                           31
+     $ne                             1
+     $not                            6
+     $xor                            2
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod$823999466288c90fc66a121a247ad477cc27bb8d\async_fifo.
+Creating SMT-LIBv2 representation of module async_fifo_formal.
+
+End of script. Logfile hash: 963a7a8a28, CPU: user 0.01s system 0.02s, MEM: 16.13 MB peak
+Yosys 0.33 (git sha1 2584903a060)
+Time spent: 74% 2x write_smt2 (0 sec), 18% 2x read_rtlil (0 sec), ...

@@ -1,0 +1,1515 @@
+{
+  "$schema": "https://raw.githubusercontent.com/YosysHQ/yosys/master/misc/jny.schema.json",
+  "generator": "Yosys 0.33 (git sha1 2584903a060)",
+  "version": "0.0.1",
+  "invocation": "write_jny -no-connections ../model/design.json ",
+  "features": ["attributes", "properties"],
+  "modules": [
+      {
+        "name": "$paramod$823999466288c90fc66a121a247ad477cc27bb8d\\async_fifo",
+        "cell_sorts": [
+          {
+            "type": "$xor",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [5, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$xor$async_fifo.sv:108$262",
+                  "attributes": {
+                    "src": "async_fifo.sv:108.13-109.35"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000100",
+                    "Y_WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$xor$async_fifo.sv:95$259",
+                  "attributes": {
+                    "src": "async_fifo.sv:95.13-96.35"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000100",
+                    "Y_WIDTH": "00000000000000000000000000000101"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$mem_v2",
+            "ports": [
+                {
+                  "name": "RD_ADDR",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "RD_ARST",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "RD_CLK",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "RD_DATA",
+                  "direction": "",
+                  "range": [8, 0]
+                },
+                {
+                  "name": "RD_EN",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "RD_SRST",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "WR_ADDR",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "WR_CLK",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "WR_DATA",
+                  "direction": "io",
+                  "range": [8, 0]
+                },
+                {
+                  "name": "WR_EN",
+                  "direction": "io",
+                  "range": [8, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "mem",
+                  "attributes": {
+                    "src": "async_fifo.sv:37.28-37.31"
+                  },
+                  "parameters": {
+                    "ABITS": "00000000000000000000000000000100",
+                    "INIT": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+                    "MEMID": "\\mem",
+                    "OFFSET": "00000000000000000000000000000000",
+                    "RD_ARST_VALUE": "xxxxxxxx",
+                    "RD_CE_OVER_SRST": "0",
+                    "RD_CLK_ENABLE": "0",
+                    "RD_CLK_POLARITY": "0",
+                    "RD_COLLISION_X_MASK": "0",
+                    "RD_INIT_VALUE": "xxxxxxxx",
+                    "RD_PORTS": "00000000000000000000000000000001",
+                    "RD_SRST_VALUE": "xxxxxxxx",
+                    "RD_TRANSPARENCY_MASK": "0",
+                    "RD_WIDE_CONTINUATION": "0",
+                    "SIZE": "00000000000000000000000000010000",
+                    "WIDTH": "00000000000000000000000000001000",
+                    "WR_CLK_ENABLE": "1",
+                    "WR_CLK_POLARITY": "1",
+                    "WR_PORTS": "00000000000000000000000000000001",
+                    "WR_PRIORITY_MASK": "0",
+                    "WR_WIDE_CONTINUATION": "0"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$mux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [8, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [8, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [8, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$381",
+                  "attributes": {
+                    "src": "async_fifo.sv:210.18-210.33|async_fifo.sv:210.14-213.49"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000001000"
+                  }
+                },
+                {
+                  "name": "$procmux$384",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:171.13-171.28|async_fifo.sv:171.9-173.35"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procmux$387",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:157.13-157.27|async_fifo.sv:157.9-158.56"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$390",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:157.13-157.27|async_fifo.sv:157.9-158.56"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000001000"
+                  }
+                },
+                {
+                  "name": "$procmux$393",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:157.13-157.27|async_fifo.sv:157.9-158.56"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000100"
+                  }
+                },
+                {
+                  "name": "$procmux$396",
+                  "attributes": {
+                    "full_case": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:122.13-122.27|async_fifo.sv:122.9-124.35"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$adff",
+            "ports": [
+                {
+                  "name": "ARST",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "CLK",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "D",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Q",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procdff$426",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:316.5-326.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "0",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$427",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:281.5-291.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "1",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$428",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:246.5-261.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "00000",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procdff$429",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:246.5-261.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "00000",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procdff$430",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:223.5-238.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "00000",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procdff$431",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:223.5-238.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "00000",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procdff$432",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:204.5-215.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "00000000",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000001000"
+                  }
+                },
+                {
+                  "name": "$procdff$433",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:182.5-197.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "00000",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procdff$434",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:182.5-197.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "00000",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procdff$438",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:133.5-148.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "00000",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$procdff$439",
+                  "attributes": {
+                    "always_ff": "00000000000000000000000000000001",
+                    "src": "async_fifo.sv:133.5-148.8"
+                  },
+                  "parameters": {
+                    "ARST_POLARITY": "0",
+                    "ARST_VALUE": "00000",
+                    "CLK_POLARITY": "1",
+                    "WIDTH": "00000000000000000000000000000101"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [2, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [2, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$not$async_fifo.sv:303$298",
+                  "attributes": {
+                    "src": "async_fifo.sv:303.18-304.51"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000010",
+                    "Y_WIDTH": "00000000000000000000000000000010"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_not$async_fifo.sv:122$264",
+                  "attributes": {
+                    "src": "async_fifo.sv:122.22-122.27"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_not$async_fifo.sv:171$279",
+                  "attributes": {
+                    "src": "async_fifo.sv:171.22-171.28"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$logic_and",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$logic_and$async_fifo.sv:122$265",
+                  "attributes": {
+                    "src": "async_fifo.sv:122.13-122.27"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$logic_and$async_fifo.sv:171$280",
+                  "attributes": {
+                    "src": "async_fifo.sv:171.13-171.28"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$eq",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$eq$async_fifo.sv:271$294",
+                  "attributes": {
+                    "src": "async_fifo.sv:271.14-272.31"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000101",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo.sv:301$299",
+                  "attributes": {
+                    "src": "async_fifo.sv:301.14-307.15"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000101",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$add",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [5, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [5, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$add$async_fifo.sv:124$266",
+                  "attributes": {
+                    "src": "async_fifo.sv:124.17-124.34"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000101"
+                  }
+                },
+                {
+                  "name": "$add$async_fifo.sv:173$281",
+                  "attributes": {
+                    "src": "async_fifo.sv:173.17-173.34"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000101",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000101"
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "dynports": "00000000000000000000000000000001",
+            "hdlname": "\\async_fifo",
+            "src": "async_fifo.sv:1.1-373.10"
+        }
+      },
+      {
+        "name": "async_fifo_formal",
+        "cell_sorts": [
+          {
+            "type": "$mux",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "S",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procmux$371",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:137.13-137.32|async_fifo_formal.sv:137.9-142.12"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$373",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:137.13-137.32|async_fifo_formal.sv:137.9-142.12"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procmux$379",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:130.13-130.33|async_fifo_formal.sv:130.9-131.47"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000100"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$ne",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$ne$async_fifo_formal.sv:130$81",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:130.13-130.33"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000100",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000100",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$dff",
+            "ports": [
+                {
+                  "name": "CLK",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "D",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Q",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$procdff$398",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:511.5-519.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$400",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:494.5-502.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$402",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:477.5-485.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$404",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:460.5-468.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$407",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:430.5-451.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$409",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:285.5-300.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$411",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:261.5-276.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$413",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:241.5-252.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$415",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:221.5-232.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$417",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:204.5-212.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$418",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:204.5-212.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$419",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:187.5-195.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$420",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:187.5-195.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$421",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:170.5-178.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$423",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:153.5-161.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$procdff$425",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:128.5-133.8"
+                  },
+                  "parameters": {
+                    "CLK_POLARITY": "00000000000000000000000000000000",
+                    "WIDTH": "00000000000000000000000000000100"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$initstate",
+            "ports": [
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$initstate$48",
+                  "attributes": {
+                    "module_not_derived": "00000000000000000000000000000001",
+                    "src": "async_fifo_formal.sv:0.0-0.0"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$ge",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [3, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$ge$async_fifo_formal.sv:137$88",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:137.13-137.32"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000100",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000011",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$paramod$823999466288c90fc66a121a247ad477cc27bb8d\\async_fifo",
+            "ports": [
+                {
+                  "name": "empty",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "full",
+                  "direction": "",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "rd_clk",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "rd_data",
+                  "direction": "",
+                  "range": [8, 0]
+                },
+                {
+                  "name": "rd_en",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "rd_rst_n",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "wr_clk",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "wr_data",
+                  "direction": "io",
+                  "range": [8, 0]
+                },
+                {
+                  "name": "wr_en",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "wr_rst_n",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "dut",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:48.7-60.6"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$not",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$eq$async_fifo_formal.sv:174$100",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:174.20-174.32"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo_formal.sv:191$105",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:191.20-191.40"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo_formal.sv:208$110",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:208.20-208.40"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$cover",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "EN",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$cover$async_fifo_formal.sv:462$217",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:462.46-464.24"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$cover$async_fifo_formal.sv:479$218",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:479.47-481.24"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$cover$async_fifo_formal.sv:496$219",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:496.28-498.24"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$cover$async_fifo_formal.sv:513$220",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:513.28-515.25"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$eq",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$eq$async_fifo_formal.sv:312$142",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:312.13-316.14"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo_formal.sv:331$148",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:331.13-335.14"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo_formal.sv:350$154",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:350.13-354.14"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo_formal.sv:369$160",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:369.13-373.14"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo_formal.sv:388$165",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:388.13-392.14"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo_formal.sv:390$164",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:390.17-391.38"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo_formal.sv:407$171",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:407.13-416.14"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$eq$async_fifo_formal.sv:409$170",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:409.17-415.18"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000001",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000101",
+                    "Y_WIDTH": "00000000000000000000000000000001"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$assume",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "EN",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$assume$async_fifo_formal.sv:108$198",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:108.18-110.33"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assume$async_fifo_formal.sv:137$200",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:137.39-139.37"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$assert",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "EN",
+                  "direction": "io",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$assert$async_fifo_formal.sv:155$202",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:155.29-157.34"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:172$203",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:172.29-174.33"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:189$204",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:189.29-191.41"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:206$205",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:206.29-208.41"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:223$206",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:223.45-228.14"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:243$207",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:243.46-248.14"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:265$208",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:265.38-270.18"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:289$209",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:289.39-294.18"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:309$210",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:309.22-317.10"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:328$211",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:328.22-336.10"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:347$212",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:347.22-355.10"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:366$213",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:366.22-374.10"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:385$214",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:385.22-393.10"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:404$215",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:404.22-417.10"
+                  },
+                  "parameters": {
+
+                  }
+                },
+                {
+                  "name": "$assert$async_fifo_formal.sv:439$216",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:439.42-443.18"
+                  },
+                  "parameters": {
+
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$anyseq",
+            "ports": [
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [0, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$anyseq$77",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:95.19-95.26"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$anyseq$78",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:96.19-96.26"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000000001"
+                  }
+                },
+                {
+                  "name": "$anyseq$79",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:97.19-97.26"
+                  },
+                  "parameters": {
+                    "WIDTH": "00000000000000000000000000001000"
+                  }
+                }
+            ]
+          },
+          {
+            "type": "$add",
+            "ports": [
+                {
+                  "name": "A",
+                  "direction": "io",
+                  "range": [4, 0]
+                },
+                {
+                  "name": "B",
+                  "direction": "io",
+                  "range": [0, 0]
+                },
+                {
+                  "name": "Y",
+                  "direction": "",
+                  "range": [4, 0]
+                }
+            ],
+            "cells": [
+                {
+                  "name": "$add$async_fifo_formal.sv:131$82",
+                  "attributes": {
+                    "src": "async_fifo_formal.sv:131.28-131.46"
+                  },
+                  "parameters": {
+                    "A_SIGNED": "00000000000000000000000000000000",
+                    "A_WIDTH": "00000000000000000000000000000100",
+                    "B_SIGNED": "00000000000000000000000000000000",
+                    "B_WIDTH": "00000000000000000000000000000001",
+                    "Y_WIDTH": "00000000000000000000000000000100"
+                  }
+                }
+            ]
+          }
+        ],
+        "attributes": {
+            "keep": "00000000000000000000000000000001",
+            "dynports": "00000000000000000000000000000001",
+            "top": "00000000000000000000000000000001",
+            "src": "async_fifo_formal.sv:3.1-521.10"
+        }
+      }
+  ]
+}

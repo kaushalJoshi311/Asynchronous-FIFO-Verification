@@ -1,0 +1,15 @@
+[options]
+mode bmc
+depth 50
+
+[engines]
+smtbmc z3
+
+[script]
+read_verilog -formal -sv async_fifo.sv
+read_verilog -formal -sv async_fifo_formal.sv
+prep -top async_fifo_formal
+
+[files]
+rtl/async_fifo.sv
+formal/async_fifo_formal.sv

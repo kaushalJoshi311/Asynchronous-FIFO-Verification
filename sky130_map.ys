@@ -1,0 +1,33 @@
+# ============================================================
+# Async FIFO - Sky130 Technology Mapping
+# ============================================================
+
+# Read RTL
+read_verilog -sv rtl/async_fifo.sv
+
+# Set top module
+hierarchy -check -top async_fifo
+
+# Read Sky130 standard-cell library
+read_liberty -lib /home/kaushal272/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# RTL synthesis
+synth -top async_fifo
+
+# Map flip-flops to Sky130 sequential cells
+dfflibmap -liberty /home/kaushal272/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# Map combinational logic to Sky130 cells
+abc -liberty /home/kaushal272/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+# Clean unused logic
+opt_clean
+
+# Check design
+check
+
+# Print statistics
+stat
+
+# Write final Sky130 gate-level netlist
+write_verilog -noattr -noexpr -simple-lhs synthesis/async_fifo_sky130.v

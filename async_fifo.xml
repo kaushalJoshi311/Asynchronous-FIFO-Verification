@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-08-14T18:13:27" hostname="LAPTOP-PLTAI1L9" package="async_fifo" id="0" name="default" tests="19" errors="1" failures="0" time="0" skipped="19">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="ERROR"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+<error type="ERROR"/>
+</testcase>
+<testcase classname="default" name="Property COVER in async_fifo_formal at async_fifo_formal.sv:462.46-464.24" time="0" type="COVER" location="async_fifo_formal.sv:462.46-464.24" id="$cover$async_fifo_formal.sv:462$217">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in async_fifo_formal at async_fifo_formal.sv:479.47-481.24" time="0" type="COVER" location="async_fifo_formal.sv:479.47-481.24" id="$cover$async_fifo_formal.sv:479$218">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in async_fifo_formal at async_fifo_formal.sv:496.28-498.24" time="0" type="COVER" location="async_fifo_formal.sv:496.28-498.24" id="$cover$async_fifo_formal.sv:496$219">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property COVER in async_fifo_formal at async_fifo_formal.sv:513.28-515.25" time="0" type="COVER" location="async_fifo_formal.sv:513.28-515.25" id="$cover$async_fifo_formal.sv:513$220">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:155.29-157.34" time="0" type="ASSERT" location="async_fifo_formal.sv:155.29-157.34" id="$assert$async_fifo_formal.sv:155$202">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:172.29-174.33" time="0" type="ASSERT" location="async_fifo_formal.sv:172.29-174.33" id="$assert$async_fifo_formal.sv:172$203">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:189.29-191.41" time="0" type="ASSERT" location="async_fifo_formal.sv:189.29-191.41" id="$assert$async_fifo_formal.sv:189$204">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:206.29-208.41" time="0" type="ASSERT" location="async_fifo_formal.sv:206.29-208.41" id="$assert$async_fifo_formal.sv:206$205">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:223.45-228.14" time="0" type="ASSERT" location="async_fifo_formal.sv:223.45-228.14" id="$assert$async_fifo_formal.sv:223$206">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:243.46-248.14" time="0" type="ASSERT" location="async_fifo_formal.sv:243.46-248.14" id="$assert$async_fifo_formal.sv:243$207">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:265.38-270.18" time="0" type="ASSERT" location="async_fifo_formal.sv:265.38-270.18" id="$assert$async_fifo_formal.sv:265$208">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:289.39-294.18" time="0" type="ASSERT" location="async_fifo_formal.sv:289.39-294.18" id="$assert$async_fifo_formal.sv:289$209">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:309.22-317.10" time="0" type="ASSERT" location="async_fifo_formal.sv:309.22-317.10" id="$assert$async_fifo_formal.sv:309$210">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:328.22-336.10" time="0" type="ASSERT" location="async_fifo_formal.sv:328.22-336.10" id="$assert$async_fifo_formal.sv:328$211">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:347.22-355.10" time="0" type="ASSERT" location="async_fifo_formal.sv:347.22-355.10" id="$assert$async_fifo_formal.sv:347$212">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:366.22-374.10" time="0" type="ASSERT" location="async_fifo_formal.sv:366.22-374.10" id="$assert$async_fifo_formal.sv:366$213">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:385.22-393.10" time="0" type="ASSERT" location="async_fifo_formal.sv:385.22-393.10" id="$assert$async_fifo_formal.sv:385$214">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:404.22-417.10" time="0" type="ASSERT" location="async_fifo_formal.sv:404.22-417.10" id="$assert$async_fifo_formal.sv:404$215">
+<skipped />
+</testcase>
+<testcase classname="default" name="Property ASSERT in async_fifo_formal at async_fifo_formal.sv:439.42-443.18" time="0" type="ASSERT" location="async_fifo_formal.sv:439.42-443.18" id="$assert$async_fifo_formal.sv:439$216">
+<skipped />
+</testcase>
+<system-out>SBY 18:13:26 [formal/async_fifo] Removing directory '/home/kaushal272/async_fifo_verification/formal/async_fifo'.
+SBY 18:13:26 [formal/async_fifo] Copy '/home/kaushal272/async_fifo_verification/rtl/async_fifo.sv' to '/home/kaushal272/async_fifo_verification/formal/async_fifo/src/async_fifo.sv'.
+SBY 18:13:26 [formal/async_fifo] Copy '/home/kaushal272/async_fifo_verification/formal/async_fifo_formal.sv' to '/home/kaushal272/async_fifo_verification/formal/async_fifo/src/async_fifo_formal.sv'.
+SBY 18:13:26 [formal/async_fifo] engine_0: smtbmc z3
+SBY 18:13:26 [formal/async_fifo] base: starting process &quot;cd formal/async_fifo/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:191: Warning: Identifier `\dut.wr_ptr_bin' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:208: Warning: Identifier `\dut.rd_ptr_bin' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:226: Warning: Identifier `\dut.wr_ptr_bin_next' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:246: Warning: Identifier `\dut.rd_ptr_bin_next' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:312: Warning: Identifier `\dut.wr_ptr_gray' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:331: Warning: Identifier `\dut.rd_ptr_gray' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:350: Warning: Identifier `\dut.wr_ptr_gray_next' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:369: Warning: Identifier `\dut.rd_ptr_gray_next' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:388: Warning: Identifier `\dut.empty_next' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:391: Warning: Identifier `\dut.wr_ptr_gray_sync2' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:407: Warning: Identifier `\dut.full_next' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:414: Warning: Identifier `\dut.rd_ptr_gray_sync2' is implicitly declared.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:414: Warning: Range select [2:0] out of bounds on signal `\dut.rd_ptr_gray_sync2': Setting all 3 result bits to undef.
+SBY 18:13:26 [formal/async_fifo] base: async_fifo_formal.sv:411: Warning: Range select [4:3] out of bounds on signal `\dut.rd_ptr_gray_sync2': Setting all 2 result bits to undef.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\wr_clk is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\rd_clk is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.full_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.wr_ptr_gray_sync2 is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.empty_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.rd_ptr_bin_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.rd_ptr_gray_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.wr_ptr_bin_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.wr_ptr_gray_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.rd_ptr_gray is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.wr_ptr_gray is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.rd_ptr_bin is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: Warning: Wire async_fifo_formal.\dut.wr_ptr_bin is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] base: finished (returncode=0)
+SBY 18:13:26 [formal/async_fifo] prep: starting process &quot;cd formal/async_fifo/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\wr_clk is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\rd_clk is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.full_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.wr_ptr_gray_sync2 is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.empty_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.rd_ptr_bin_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.rd_ptr_gray_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.wr_ptr_bin_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.wr_ptr_gray_next is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.rd_ptr_gray is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.wr_ptr_gray is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.rd_ptr_bin is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: Warning: Wire async_fifo_formal.\dut.wr_ptr_bin is used but has no driver.
+SBY 18:13:26 [formal/async_fifo] prep: finished (returncode=0)
+SBY 18:13:26 [formal/async_fifo] smt2: starting process &quot;cd formal/async_fifo/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 18:13:26 [formal/async_fifo] smt2: finished (returncode=0)
+SBY 18:13:26 [formal/async_fifo] engine_0: starting process &quot;cd formal/async_fifo; yosys-smtbmc -s z3 --presat --noprogress -t 50  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 18:13:27 [formal/async_fifo] engine_0: ##   0:00:00  Solver: z3
+SBY 18:13:27 [formal/async_fifo] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 18:13:27 [formal/async_fifo] engine_0: ##   0:00:00  Assumptions are unsatisfiable!
+SBY 18:13:27 [formal/async_fifo] engine_0: ##   0:00:00  Status: PREUNSAT
+SBY 18:13:27 [formal/async_fifo] engine_0: finished (returncode=1)
+SBY 18:13:27 [formal/async_fifo] engine_0: Status returned by engine: ERROR
+SBY 18:13:27 [formal/async_fifo] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:13:27 [formal/async_fifo] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:13:27 [formal/async_fifo] summary: engine_0 (smtbmc z3) returned ERROR
+SBY 18:13:27 [formal/async_fifo] summary: engine_0 did not produce any traces
+SBY 18:13:27 [formal/async_fifo] DONE (ERROR, rc=16)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>
